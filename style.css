@@ -15,3 +15,8 @@ pre{background:var(--tc);min-height:4.4em;font-size:16px;white-space:pre-wrap;ov
 footer{font-size:14px;margin-top:20px;text-align:center}
 .set{margin-top:24px}.list{list-style:none;padding:0;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}.list li{display:flex;margin:0}.list a{flex:1;border:2px solid var(--c);border-radius:10px;padding:11px 14px;font-weight:700;text-decoration:none}
 @media(min-width:760px){.py{padding:18px}.io{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,30%);grid-template-areas:"s o" "r r";column-gap:12px}.s{grid-area:s}.row{grid-area:r;margin-bottom:0}.o{grid-area:o;display:flex;flex-direction:column}.o pre{flex:1}.cards{grid-template-columns:1fr 1fr}h1{font-size:36px}}
+/* script colors, after VS Code's light theme */
+.ed{position:relative}#hl{display:none}.on #hl{display:block;position:absolute;inset:0;overflow:hidden;border:2px solid transparent;border-radius:10px;padding:10px;background:#fff;pointer-events:none}
+#hl code{display:block;font:14px/1.45 Mono,ui-monospace,Menlo,Consolas,monospace;white-space:pre;tab-size:8;color:#15181d}.on textarea{position:relative;background:transparent;color:transparent;caret-color:#15181d}.on textarea::selection{background:#add6ff80;color:transparent}
+.r{color:#008000}.q{color:#a31515}.n{color:#08734b}.k{color:#af00db}.d{color:#0000ff}.f{color:#795e26}.v{color:#001080}
+@media(forced-colors:active){.on #hl{display:none}.on textarea{color:CanvasText;background:Canvas}}

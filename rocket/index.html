@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All Three in a Rocket | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All Three in a Rocket | Curious Up Close</title><link rel="stylesheet" href="../style.css?v=24155c06"></head>
 <body><header><h1>All Three in a Rocket</h1><p>Curious Up Close · Newton’s Laws</p></header><main>
 <section class="py"><h2>Check it in Python</h2>
-<div class="io"><div class="s"><label for="code">Script (you can change it!)</label><textarea id="code" rows="16" spellcheck="false" autocapitalize="off" autocomplete="off"># e6 means &quot;times a million&quot;.
+<div class="io"><div class="s"><label for="code">Script (you can change it!)</label><div class="ed"><div id="hl" aria-hidden="true"><code></code></div><textarea id="code" rows="16" spellcheck="false" autocapitalize="off" autocomplete="off"># e6 means &quot;times a million&quot;.
 thrust, mass = 34.5e6, 2.9e6   # N and kg
 
 # Look at the launch, then 1 minute
@@ -16,7 +16,7 @@ for t in (0, 60, 120):         # seconds
     # Force / mass, minus gravity&#x27;s
     # pull. Lighter rocket, faster
     # speed-up.
-    print(t, round(thrust / m - 9.8, 1))</textarea></div>
+    print(t, round(thrust / m - 9.8, 1))</textarea></div></div>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <div class="o"><span class="lab">Output</span><pre id="out" aria-label="What the program printed" aria-live="polite"></pre></div></div><p class="note">m/s² after 0, 60 and 120 seconds. A rough model: steady push, straight up, no air.</p>
 <p class="note">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p></section>
@@ -24,4 +24,4 @@ for t in (0, 60, 120):         # seconds
 <section class="card h"><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Saturn_V">The Saturn V Moon rocket</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Rocket">How rockets work</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 </div>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
-</main><script src="../app.js"></script></body></html>
+</main><script src="../app.js?v=24155c06"></script></body></html>
