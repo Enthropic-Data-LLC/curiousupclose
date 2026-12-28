@@ -20,3 +20,5 @@ footer{font-size:14px;margin-top:20px;text-align:center}
 #hl code{display:block;font:14px/1.45 Mono,ui-monospace,Menlo,Consolas,monospace;white-space:pre;tab-size:8;color:#15181d}.on textarea{position:relative;background:transparent;color:transparent;caret-color:#15181d}.on textarea::selection{background:#add6ff80;color:transparent}
 .r{color:#008000}.q{color:#a31515}.n{color:#08734b}.k{color:#af00db}.d{color:#0000ff}.f{color:#795e26}.v{color:#001080}
 @media(forced-colors:active){.on #hl{display:none}.on textarea{color:CanvasText;background:Canvas}}
+.std{margin-top:12px}.std summary{font-weight:700;cursor:pointer;color:var(--c)}.std li,.stds li{margin:10px 0}.stds{list-style:none;padding:0}.gr{opacity:.75}
+.std h3{margin:12px 0 0;font-size:17px}.read{max-width:44em}.stds a{display:inline-block;padding:4px 0}
