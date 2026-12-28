@@ -1,0 +1,9 @@
+*{box-sizing:border-box;margin:0}body{font:17px/1.5 system-ui,sans-serif;color:#15181d;background:#eef2f8;padding:0 0 32px}
+header{background:#124a8c;color:#fff;padding:20px 16px}header>*,main{max-width:820px;margin:auto}h1{font-size:28px;line-height:1.2}header p{margin-top:4px}
+main{padding:16px}label{font-weight:700;display:block;margin-bottom:4px}input,textarea{width:100%;border:2px solid #15181d;border-radius:10px;background:#fff;color:inherit;padding:10px}
+input{font-size:22px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}input::placeholder{color:#5b6470;font-weight:500;text-transform:none;letter-spacing:0}
+textarea,pre{font:14px/1.45 ui-monospace,"DejaVu Sans Mono",Menlo,Consolas,monospace}textarea{white-space:pre;overflow:auto;height:27em;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}button{font:700 17px system-ui,sans-serif;min-height:48px;padding:0 22px;border-radius:10px;border:2px solid #124a8c;background:#fff;color:#124a8c}#run{background:#124a8c;color:#fff}button:disabled{opacity:.55}
+:focus-visible{outline:3px solid #b0420a;outline-offset:2px}pre{background:#fff;border:2px solid #124a8c;border-radius:10px;padding:12px;min-height:5em;font-size:18px;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:18px}pre.bad{border-color:#b0420a;font-size:14px}
+section{margin-top:18px}h2{font-size:20px;margin-bottom:4px}ul{padding-left:22px}footer{font-size:14px;margin-top:24px}
+.list{list-style:none;padding:0;margin-top:14px}.list li{background:#fff;border:2px solid #124a8c;border-radius:10px;padding:14px;margin-bottom:10px}.list a{font-size:20px;font-weight:700}a{color:#124a8c}main p+p,main ul+p{margin-top:10px}main li{margin-top:4px}

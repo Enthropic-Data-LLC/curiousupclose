@@ -1,0 +1,4 @@
+# curiousupclose.com
+Pages where you can run the short Python programs printed on Curious Up Close posters. Everything runs in the visitor's browser.
+
+`py-314.0.8/` is an unmodified copy of [Pyodide](https://github.com/pyodide/pyodide) 314.0.8, under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/). It includes Python, under the [PSF License](https://docs.python.org/3/license.html).
