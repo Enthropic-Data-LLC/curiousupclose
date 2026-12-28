@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Build an Enigma | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
-<body><header><h1>Build an Enigma</h1><p>From the poster The Travels of the Enigma</p></header><main>
+<body><header><h1>Build an Enigma</h1><p>From the poster “The Travels of the Enigma”</p></header><main>
 <label for="word">Your secret word (letters only, up to 21)</label><input id="word" data-start="CURIOUS" data-max="21" placeholder="Try your name" autocomplete="off" autocapitalize="characters" spellcheck="false">
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre>
-<label for="code">The program. You can change it!</label><textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off">A = &quot;ABCDEFGHIJKLMNOPQRSTUVWXYZ&quot;
+<label for="code">The program. You can change it!</label><textarea id="code" rows="20" spellcheck="false" autocapitalize="off" autocomplete="off">A = &quot;ABCDEFGHIJKLMNOPQRSTUVWXYZ&quot;
 wheels = [&quot;EKMFLGDQVZNTOWYHXUSPAIBRCJ&quot;,    # wheel I
           &quot;AJDKSIRUXBLHWTMCQGZNPYFVOE&quot;,    # wheel II
           &quot;BDFHJLCPRTXVZNYEIWGAKMUSQO&quot;]    # wheel III
@@ -22,6 +22,6 @@ def enigma(text):                 # up to 21 capitals
         out += A[n]
     return out
 print(enigma(&quot;CURIOUS&quot;), enigma(enigma(&quot;CURIOUS&quot;)))</textarea>
-<section><h2>Things to try</h2><ul><li>Your word comes out in code. Then the program codes the code, and your word comes back.</li><li>No letter ever turns into itself. Can you catch it breaking that rule?</li><li>Type AAAAA. You should get BDZGO.</li><li>Give a friend your coded word. They can type it here to read it.</li></ul><p>Change the code, too. What happens if you change the <b>(0, 0, turn)</b> part? Both of you would need the same change.</p></section>
+<section><h2>Try this</h2><ul><li>Your word comes out in code. Then the program codes the code, and your word comes back.</li><li>No letter ever turns into itself. Can you catch it breaking that rule?</li><li>Type AAAAA. You should get BDZGO.</li><li>Give a friend your coded word. They can type it here to read it.</li></ul><p>Change the code, too. What happens if you change the <b>(0, 0, turn)</b> part? Both of you would need the same change.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
 </main><script src="../app.js"></script></body></html>

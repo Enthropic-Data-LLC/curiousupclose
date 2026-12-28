@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The number i tried to get real. | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
+<body><header><h1>The number i tried to get real.</h1><p>From the poster “The number i tried to get real.”</p></header><main>
+<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
+<pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Python writes i as 1j. Watch it go around and come back to 1.</p>
+<label for="code">The program. You can change it!</label><textarea id="code" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">z = 1
+for turn in range(4):
+    z = z * 1j
+    print(turn + 1, z.real + 0, z.imag + 0)</textarea>
+<section><h2>Try this</h2><p>Change range(4) to range(8). What happens after you get back to 1?</p></section>
+<footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
+</main><script src="../app.js"></script></body></html>

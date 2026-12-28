@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Solving with Matrices | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
+<body><header><h1>Solving with Matrices</h1><p>From the poster “Solving with Matrices”</p></header><main>
+<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
+<pre id="out" aria-label="What the program printed" aria-live="polite"></pre>
+<label for="code">The program. You can change it!</label><textarea id="code" rows="10" spellcheck="false" autocapitalize="off" autocomplete="off">a, b, c, d = 2, 1, 1, 3
+p, q = 8, 9
+det = a*d - b*c
+x = (p*d - b*q) / det
+y = (a*q - c*p) / det
+print(&quot;det =&quot;, det)
+print(&quot;x =&quot;, x)
+print(&quot;y =&quot;, y)</textarea>
+<section><h2>Try this</h2><p>Change the prices, 8 and 9. Do x and y still come out as whole numbers?</p></section>
+<footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
+</main><script src="../app.js"></script></body></html>
