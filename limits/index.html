@@ -3,12 +3,24 @@
 <body><header><h1>Infinitely many mathematicians walk into a juice bar.</h1><p>From the poster “Infinitely many mathematicians walk into a juice bar.”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Twenty people in, and the second glass is nearly full.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="8" spellcheck="false" autocapitalize="off" autocomplete="off">total, order = 0, 1
+<label for="code">The program. You can change it!</label><textarea id="code" rows="20" spellcheck="false" autocapitalize="off" autocomplete="off"># The first person orders 1 glass.
+total, order = 0, 1
+
+# 20 people order, one after another.
 for person in range(1, 21):
+    # Add this order to the total.
     total += order
+
+    # The next person orders half as
+    # much.
     order /= 2
+
+    # Print only some of the lines.
     if person in (1, 2, 3, 10, 20):
-        print(person, round(total, 6))</textarea>
+        # The total gets closer and
+        # closer to 2, but never goes
+        # past it.
+        print(person, round(total, 6))</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change order /= 2 to order /= 3. Which number does the total creep toward?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Limit_(mathematics)">Limits</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/1/2_%2B_1/4_%2B_1/8_%2B_1/16_%2B_%E2%8B%AF">One half plus one quarter, and so on</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

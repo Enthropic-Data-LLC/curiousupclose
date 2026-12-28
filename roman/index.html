@@ -3,14 +3,25 @@
 <body><header><h1>What do you call a number that can’t sit still?</h1><p>From the poster “What do you call a number that can’t sit still?”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Take the biggest piece you can, again and again.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="10" spellcheck="false" autocapitalize="off" autocomplete="off">marks = (10, &quot;X&quot;), (9, &quot;IX&quot;), (5, &quot;V&quot;), (4, &quot;IV&quot;), (1, &quot;I&quot;)
+<label for="code">The program. You can change it!</label><textarea id="code" rows="21" spellcheck="false" autocapitalize="off" autocomplete="off"># The marks from biggest to smallest.
+# IX and IV need their own spots,
+# because they mean &quot;one less than&quot;.
+marks = (10, &quot;X&quot;), (9, &quot;IX&quot;), (5, &quot;V&quot;), (4, &quot;IV&quot;), (1, &quot;I&quot;)
 for n in (14, 16, 39):
+    # Start with an empty answer.
     out = &quot;&quot;
+
+    # Try each mark in order.
     for size, mark in marks:
+        # While this mark still fits,
+        # use it again.
         while n &gt;= size:
+            # Write the mark, then
+            # take its size away from
+            # n.
             out += mark
             n -= size
-    print(out)</textarea>
+    print(out)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Add your age to the list. Then add 50. What piece is the program missing?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Roman_numerals">Roman numerals</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system">Our number system</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

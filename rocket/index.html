@@ -3,10 +3,21 @@
 <body><header><h1>All Three in a Rocket</h1><p>From the poster “All Three in a Rocket”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">m/s² after 0, 60 and 120 seconds. A rough model: steady push, straight up, no air.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">thrust, mass = 34.5e6, 2.9e6   # N and kg
+<label for="code">The program. You can change it!</label><textarea id="code" rows="17" spellcheck="false" autocapitalize="off" autocomplete="off"># e6 means &quot;times a million&quot;.
+thrust, mass = 34.5e6, 2.9e6   # N and kg
+
+# Look at the launch, then 1 minute
+# later, then 2 minutes later.
 for t in (0, 60, 120):         # seconds
+    # The rocket burns 13,000 kg
+    # every second, so it keeps
+    # getting lighter.
     m = mass - 13_000 * t      # fuel burned
-    print(t, round(thrust / m - 9.8, 1))</textarea>
+
+    # Force / mass, minus gravity&#x27;s
+    # pull. Lighter rocket, faster
+    # speed-up.
+    print(t, round(thrust / m - 9.8, 1))</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change 13_000 to 10_000, so fuel burns more slowly. Does the rocket still speed up more and more?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Saturn_V">The Saturn V Moon rocket</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Rocket">How rockets work</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

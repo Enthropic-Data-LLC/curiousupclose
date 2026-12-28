@@ -3,11 +3,20 @@
 <body><header><h1>How Scales Work</h1><p>From the poster “How Scales Work”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Weight is a pull, in newtons (N). Mass is how much stuff.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="7" spellcheck="false" autocapitalize="off" autocomplete="off">mass = 60                # kilograms
+<label for="code">The program. You can change it!</label><textarea id="code" rows="16" spellcheck="false" autocapitalize="off" autocomplete="off"># Mass is how much stuff you&#x27;re made
+# of.
+mass = 60                # kilograms
+
+# How hard each world pulls on every
+# kilogram.
 pull = {&quot;Earth&quot;: 9.8, &quot;Moon&quot;: 1.6}
 for place in pull:
+    # Weight changes from place to
+    # place...
     print(place, round(mass * pull[place]), &quot;N&quot;)
-print(&quot;mass still&quot;, mass)</textarea>
+
+# ...but mass doesn&#x27;t.
+print(&quot;mass still&quot;, mass)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change 60 to your own mass. Then add "Mars": 3.7 to the list.</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Weighing_scale">Weighing scales</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Strain_gauge">Strain gauges</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

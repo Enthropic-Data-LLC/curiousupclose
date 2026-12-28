@@ -3,10 +3,22 @@
 <body><header><h1>Adding 1 to n</h1><p>From the poster “Adding 1 to n”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Try a billion. The fast way still takes one step.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">n = 1000
+<label for="code">The program. You can change it!</label><textarea id="code" rows="18" spellcheck="false" autocapitalize="off" autocomplete="off"># Add every whole number from 1 to n.
+n = 1000
+
+# The slow way: add them one at a
+# time. range stops just before its
+# last number, so we use n + 1.
 slow = sum(range(1, n + 1))   # 1,000 steps
+
+# The fast way: pair the first with
+# the last, the second with the next
+# to last, and so on. Every pair has
+# the same sum.
 fast = n * (n + 1) // 2       # 1 step
-print(slow, fast)</textarea>
+
+# Both ways agree.
+print(slow, fast)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change 1000 to 10_000_000. You may notice a wait. That’s the slow way working.</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Triangular_number">Triangular numbers</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss">Carl Friedrich Gauss</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

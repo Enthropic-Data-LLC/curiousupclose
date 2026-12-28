@@ -3,10 +3,16 @@
 <body><header><h1>Prime numbers are terrible at sharing.</h1><p>From the poster “Prime numbers are terrible at sharing.”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">How many group sizes can share evenly?</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">for cookies in (7, 12, 13, 24):
+<label for="code">The program. You can change it!</label><textarea id="code" rows="12" spellcheck="false" autocapitalize="off" autocomplete="off">for cookies in (7, 12, 13, 24):
+    # Which numbers of friends can
+    # share the cookies with none
+    # left over?
     ways = [n for n in range(1, cookies + 1)
             if cookies % n == 0]
-    print(cookies, len(ways), &quot;ways&quot;)</textarea>
+
+    # Prime numbers have only 2 ways:
+    # one friend, or one cookie each.
+    print(cookies, len(ways), &quot;ways&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Add 36 and 37 to the list. Which one is better for sharing?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Prime_number">Prime numbers</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes">The Sieve of Eratosthenes</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

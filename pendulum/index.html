@@ -3,11 +3,22 @@
 <body><header><h1>Pendulums</h1><p>From the poster “Pendulums”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="7" spellcheck="false" autocapitalize="off" autocomplete="off">from math import pi, radians, sin, sqrt
+<label for="code">The program. You can change it!</label><textarea id="code" rows="18" spellcheck="false" autocapitalize="off" autocomplete="off">from math import pi, radians, sin, sqrt
+
+# The length of the string, in
+# meters.
 for L in (0.25, 1, 4):
+    # The time for one swing over and
+    # back, in seconds. Make it 4
+    # times as long and it takes only
+    # twice the time.
     print(L, round(2 * pi * sqrt(L / 9.8), 1))
+
+# A Foucault pendulum seems to turn
+# as Earth spins. How fast depends on
+# how far you are from the equator.
 turn = 15 * sin(radians(48.9))   # Paris
-print(round(turn, 1), &quot;degrees/hour&quot;)</textarea>
+print(round(turn, 1), &quot;degrees/hour&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change 48.9 to your own latitude. How fast would the swing turn where you live?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Pendulum">Pendulums</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Foucault_pendulum">The pendulum that shows Earth turning</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Cuckoo_clock">Cuckoo clocks</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

@@ -3,9 +3,17 @@
 <body><header><h1>The average family has 1.9 kids.</h1><p>From the poster “The average family has 1.9 kids.”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">One very rich person moves in. Which number tells you more about the street?</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="5" spellcheck="false" autocapitalize="off" autocomplete="off">from statistics import mean, median
+<label for="code">The program. You can change it!</label><textarea id="code" rows="13" spellcheck="false" autocapitalize="off" autocomplete="off">from statistics import mean, median
+
+# Four people with ordinary pay, and
+# one with a giant paycheck.
 pay = [30, 32, 35, 38, 1000]   # thousands
-print(mean(pay), median(pay))</textarea>
+
+# mean adds them up and shares
+# equally. median is the one in the
+# middle. Which one describes most
+# people here?
+print(mean(pay), median(pay))</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change 1000 to 40. How do the two answers move?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Average">Averages</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Median">Median</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

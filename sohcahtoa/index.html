@@ -3,11 +3,23 @@
 <body><header><h1>What’s the loudest volcano in math class?</h1><p>From the poster “What’s the loudest volcano in math class?”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Go the other way, too: the sides tell you the angle.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="7" spellcheck="false" autocapitalize="off" autocomplete="off">from math import atan2, degrees, sin, cos, tan
+<label for="code">The program. You can change it!</label><textarea id="code" rows="19" spellcheck="false" autocapitalize="off" autocomplete="off">from math import atan2, degrees, sin, cos, tan
+
+# A 3-4-5 triangle. The side across
+# from the angle is 3, and the side
+# next to it is 4.
 angle = atan2(3, 4)
+
+# Python measures angles in radians,
+# so change to degrees for people.
 print(round(degrees(angle), 1), &quot;degrees&quot;)
+
+# Use all three functions on the same
+# angle.
 for f in (sin, cos, tan):
-    print(f.__name__, round(f(angle), 2))</textarea>
+    # sin = 3/5, cos = 4/5 and tan =
+    # 3/4.
+    print(f.__name__, round(f(angle), 2))</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change atan2(3, 4) to atan2(1, 1). Which two answers match?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Trigonometry">Trigonometry</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa">Krakatoa, the loud volcano</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

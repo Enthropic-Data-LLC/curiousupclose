@@ -3,10 +3,18 @@
 <body><header><h1>Newton and His Rivals</h1><p>From the poster “Newton and His Rivals”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Newton’s check: how far the Moon falls toward us each minute.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">moon = 60     # Earth radii away
+<label for="code">The program. You can change it!</label><textarea id="code" rows="14" spellcheck="false" autocapitalize="off" autocomplete="off"># The Moon is about 60 times farther
+# from Earth&#x27;s center than you are.
+moon = 60     # Earth radii away
+
+# Gravity gets weaker with the square
+# of the distance.
 fall = 9.8 / moon ** 2
 print(round(fall, 4), &quot;m/s2&quot;)
-print(round(fall / 2 * 60 ** 2, 1), &quot;m&quot;)</textarea>
+
+# How far the Moon falls toward Earth
+# in one minute (60 seconds).
+print(round(fall / 2 * 60 ** 2, 1), &quot;m&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change 60 to 1 to stand on Earth’s surface. Do you know the first answer?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Isaac_Newton">Isaac Newton</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Robert_Hooke">Robert Hooke, his rival</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica">The book that changed physics</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

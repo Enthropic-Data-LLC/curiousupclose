@@ -3,10 +3,21 @@
 <body><header><h1>Seven Units Build Them All</h1><p>From the poster “Seven Units Build Them All”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">The same number, two meanings. That’s how a spacecraft gets lost.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">pound_force = 4.45      # newtons
+<label for="code">The program. You can change it!</label><textarea id="code" rows="17" spellcheck="false" autocapitalize="off" autocomplete="off"># One pound of force is about 4.45
+# newtons.
+pound_force = 4.45      # newtons
+
+# A number without its unit is a
+# mystery.
 push = 100              # pounds? or newtons?
+
+# If it was newtons all along...
 print(push, &quot;N&quot;)
-print(push * pound_force, &quot;N&quot;)</textarea>
+
+# ...or if it was pounds. Mixing
+# these two up helped destroy a Mars
+# spacecraft in 1999.
+print(push * pound_force, &quot;N&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change push to 1. How many newtons make one pound of force?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/SI_base_unit">The metric system’s seven base units</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology">The people who keep the units</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

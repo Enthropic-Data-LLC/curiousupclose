@@ -4,24 +4,69 @@
 <label for="word">Your secret word (letters only, up to 21)</label><input id="word" data-start="CURIOUS" data-max="21" placeholder="Try your name" autocomplete="off" autocapitalize="characters" spellcheck="false">
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="20" spellcheck="false" autocapitalize="off" autocomplete="off">A = &quot;ABCDEFGHIJKLMNOPQRSTUVWXYZ&quot;
+<label for="code">The program. You can change it!</label><textarea id="code" rows="30" spellcheck="false" autocapitalize="off" autocomplete="off"># A letter&#x27;s place in the alphabet is
+# its number: A is 0, B is 1.
+A = &quot;ABCDEFGHIJKLMNOPQRSTUVWXYZ&quot;
+
+# The real wiring of three Enigma
+# wheels. In wheel I, A connects to
+# E, B connects to K, and so on.
 wheels = [&quot;EKMFLGDQVZNTOWYHXUSPAIBRCJ&quot;,    # wheel I
           &quot;AJDKSIRUXBLHWTMCQGZNPYFVOE&quot;,    # wheel II
           &quot;BDFHJLCPRTXVZNYEIWGAKMUSQO&quot;]    # wheel III
+
+# The reflector pairs up the letters
+# and sends the signal back through
+# the wheels.
 mirror  =  &quot;YRUHQSLDPXNGOKMIEBFZCWVJAT&quot;
 def enigma(text):                 # up to 21 capitals
     out = &quot;&quot;
+
+    # Take one letter at a time and
+    # count the turns.
     for turn, letter in enumerate(text, 1):
+        # Change the letter into a
+        # number.
         n = A.index(letter)
+
+        # Match each wheel with how
+        # far it has turned. Only the
+        # last wheel moves here. A
+        # real Enigma could turn all
+        # three.
         path = list(zip(wheels, (0, 0, turn)))
+
+        # The signal goes in through
+        # the wheels, from right to
+        # left.
         for w, t in reversed(path):              # in
+            # Follow the wire inside
+            # this wheel. % 26 wraps
+            # around from Z back to
+            # A.
             n = (A.index(w[(n + t) % 26]) - t) % 26
+
+        # The reflector swaps the
+        # letter for its partner.
+        # This is why no letter can
+        # become itself.
         n = A.index(mirror[n])                   # bounce
+
+        # Then back out through the
+        # same wheels, following the
+        # wires the other way.
         for w, t in path:                        # out
             n = (w.index(A[(n + t) % 26]) - t) % 26
+
+        # Change the number back into
+        # a letter and add it to the
+        # answer.
         out += A[n]
     return out
-print(enigma(&quot;CURIOUS&quot;), enigma(enigma(&quot;CURIOUS&quot;)))</textarea>
+
+# Code a word. Then code the code,
+# and the word comes back!
+print(enigma(&quot;CURIOUS&quot;), enigma(enigma(&quot;CURIOUS&quot;)))</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><ul><li>Your word comes out in code. Then the program codes the code, and your word comes back.</li><li>No letter ever turns into itself. Can you catch it breaking that rule?</li><li>Type AAAAA. You should get BDZGO.</li><li>Give a friend your coded word. They can type it here to read it.</li></ul><p>Change the code, too. What happens if you change the <b>(0, 0, turn)</b> part? Both of you would need the same change.</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Enigma_machine">The Enigma machine</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Marian_Rejewski">Marian Rejewski, who broke it first</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Bletchley_Park">Bletchley Park</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

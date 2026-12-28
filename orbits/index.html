@@ -3,13 +3,26 @@
 <body><header><h1>Orbits and Parking Spots</h1><p>From the poster “Orbits and Parking Spots”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="9" spellcheck="false" autocapitalize="off" autocomplete="off">from math import pi, sqrt
+<label for="code">The program. You can change it!</label><textarea id="code" rows="22" spellcheck="false" autocapitalize="off" autocomplete="off">from math import pi, sqrt
 GM = 3.986e14          # Earth&#x27;s gravity
+
+# Distance from Earth&#x27;s CENTER:
+# Earth&#x27;s radius plus the height of
+# the orbit, in meters.
 r = 6_371_000 + 420_000   # Space Station
+
+# The speed that makes it fall around
+# Earth without getting closer.
 v = sqrt(GM / r)
+
+# Time = distance around the circle /
+# speed.
 trip = 2 * pi * r / v
+
+# Divide by 1000 to turn meters into
+# kilometers.
 print(round(v / 1000, 1), &quot;km/s&quot;)
-print(round(trip / 60), &quot;minutes&quot;)</textarea>
+print(round(trip / 60), &quot;minutes&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change 420_000 to 35_786_000. How many hours is one trip now?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Orbit">Orbits</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Lagrange_point">Lagrange points, the parking spots</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/James_Webb_Space_Telescope">The Webb telescope, parked at one</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

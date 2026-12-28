@@ -3,13 +3,27 @@
 <body><header><h1>Saturn</h1><p>From the poster “Saturn”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="9" spellcheck="false" autocapitalize="off" autocomplete="off">from math import pi, sqrt
+<label for="code">The program. You can change it!</label><textarea id="code" rows="23" spellcheck="false" autocapitalize="off" autocomplete="off">from math import pi, sqrt
 GM = 37.931e6    # Saturn&#x27;s pull, in km and seconds
+
+# Two of Saturn&#x27;s rings, and how far
+# each edge is from Saturn&#x27;s center,
+# in km.
 for name, r in ((&quot;inner C&quot;, 74658), (&quot;outer A&quot;, 136780)):
+    # The speed a bit of ring ice
+    # needs to stay in orbit.
     speed = sqrt(GM / r)
+
+    # Time = distance around the
+    # circle / speed. Then / 3600
+    # turns seconds into hours.
     hours = 2 * pi * r / speed / 3600
+
+    # The inside goes faster than the
+    # outside, so the rings can&#x27;t be
+    # one solid piece.
     print(name, round(speed, 1), &quot;km/s,&quot;,
-          round(hours, 1), &quot;hours&quot;)</textarea>
+          round(hours, 1), &quot;hours&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Add ("Titan", 1_221_870) to the list. Divide the hours by 24 to get the length of Titan’s month.</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Saturn">Saturn</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Rings_of_Saturn">Its rings</a> (Wikipedia)</li><li><a href="https://science.nasa.gov/mission/cassini/">The Cassini mission</a> (NASA)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

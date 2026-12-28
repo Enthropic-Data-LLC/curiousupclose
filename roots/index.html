@@ -3,11 +3,23 @@
 <body><header><h1>Why do plants hate math?</h1><p>From the poster “Why do plants hate math?”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Three rounds, and it’s almost perfect.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="7" spellcheck="false" autocapitalize="off" autocomplete="off">guess = 3
+<label for="code">The program. You can change it!</label><textarea id="code" rows="19" spellcheck="false" autocapitalize="off" autocomplete="off"># We want the square root of 10.
+# Start with a guess.
+guess = 3
 for step in range(3):
+    # If the guess is too small, 10 /
+    # guess is too big. The answer is
+    # between them, so take the
+    # middle.
     guess = (guess + 10 / guess) / 2
+
+    # Watch how quickly it settles
+    # down.
     print(guess)
-print(guess * guess)</textarea>
+
+# Check it: the guess times itself
+# should be very close to 10.
+print(guess * guess)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change the 10 to 2. Which square root did you find?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Square_root">Square roots</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Phyllotaxis">Numbers in plants</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

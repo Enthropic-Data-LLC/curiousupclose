@@ -3,16 +3,28 @@
 <body><header><h1>Voyager: The Grand Tour</h1><p>From the poster “Voyager: The Grand Tour”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="12" spellcheck="false" autocapitalize="off" autocomplete="off">miles = {&quot;Voyager 1&quot;: 16_247_000_000,
+<label for="code">The program. You can change it!</label><textarea id="code" rows="24" spellcheck="false" autocapitalize="off" autocomplete="off"># How far away each spacecraft will
+# be on the 50th anniversary.
+miles = {&quot;Voyager 1&quot;: 16_247_000_000,
          &quot;Voyager 2&quot;: 13_595_000_000}   # from Earth, Aug 20, 2027
+
+# The speed of light. Radio signals
+# go this fast too.
 light = 186_282      # miles per second
 car = 70             # miles per hour
 
+# Take each name with its distance.
 for name, m in miles.items():
+    # Miles / miles per second =
+    # seconds. Then / 3600 makes
+    # hours.
     hours = m / light / 3600
+
+    # Hours / 24 = days. Then /
+    # 365.25 makes years.
     years = m / car / 24 / 365.25
     print(name, round(hours, 1), &quot;light-hours,&quot;,
-          round(years), &quot;years by car&quot;)</textarea>
+          round(years), &quot;years by car&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change car from 70 to 600, about the speed of a jet plane.</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Voyager_program">The Voyager program</a> (Wikipedia)</li><li><a href="https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/">Where are the Voyagers right now?</a> (NASA)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

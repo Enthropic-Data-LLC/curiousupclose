@@ -3,10 +3,17 @@
 <body><header><h1>The Ramp</h1><p>From the poster “The Ramp”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">No friction here. Sliding a box would take more.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off">load, height = 300, 1      # newtons, meters
+<label for="code">The program. You can change it!</label><textarea id="code" rows="13" spellcheck="false" autocapitalize="off" autocomplete="off">load, height = 300, 1      # newtons, meters
+
+# Try longer and longer ramps.
 for length in (1, 2, 3, 6, 12):
+    # The same work, spread over a
+    # longer path.
     push = load * height / length
-    print(length, &quot;m:&quot;, round(push), &quot;N&quot;)</textarea>
+
+    # Friction isn&#x27;t counted here. A
+    # real ramp takes more push.
+    print(length, &quot;m:&quot;, round(push), &quot;N&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Add 24 to the list. How long would a ramp need to be for a 10 N push?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Inclined_plane">The inclined plane</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Egyptian_pyramid_construction_techniques">How were the pyramids built?</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>

@@ -3,9 +3,15 @@
 <body><header><h1>How Batteries Work</h1><p>From the poster “How Batteries Work”</p></header><main>
 <div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
 <pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Cells in a row add their volts.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="5" spellcheck="false" autocapitalize="off" autocomplete="off">cell = 2.1            # volts, one lead-acid cell
+<label for="code">The program. You can change it!</label><textarea id="code" rows="11" spellcheck="false" autocapitalize="off" autocomplete="off">cell = 2.1            # volts, one lead-acid cell
+
+# A car battery is 6 cells in a row.
+# In a row, the volts add up.
 print(&quot;car&quot;, round(6 * cell, 1), &quot;V&quot;)
-print(&quot;four AA&quot;, 4 * 1.5, &quot;V&quot;)</textarea>
+
+# Four AA batteries of 1.5 volts
+# each.
+print(&quot;four AA&quot;, 4 * 1.5, &quot;V&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
 <section><h2>Try this</h2><p>Change the 4 to 8. What do eight AA batteries in a row give you?</p></section>
 <section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Electric_battery">Batteries</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Voltaic_pile">Volta’s first battery</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
