@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Lever | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
-<body><header><h1>The Lever</h1><p>From the poster “The Lever”</p></header><main>
-<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
-<pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">To lift Earth 1 millimeter, you would push for this many light-years!</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="20" spellcheck="false" autocapitalize="off" autocomplete="off"># Could you lift Earth with a long
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Lever | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
+<body><header><h1>The Lever</h1><p>Curious Up Close · Simple Machines</p></header><main>
+<section class="py"><h2>Check it in Python</h2>
+<div class="io"><div class="s"><label for="code">Script (you can change it!)</label><textarea id="code" rows="19" spellcheck="false" autocapitalize="off" autocomplete="off"># Could you lift Earth with a long
 # enough lever? 5.97e24 means 5.97
 # with the decimal point moved 24
 # places.
@@ -20,8 +19,12 @@ light_year = 9.46e15         # meters
 # To raise Earth by 1 millimeter
 # (0.001 meter), your end must move
 # this many light-years!
-print(f&quot;{ratio * 0.001 / light_year:,.0f}&quot;)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
-<section><h2>Try this</h2><p>Change 0.001 to 1, to lift Earth one meter.</p></section>
-<section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Lever">Levers</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Archimedes">Archimedes</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
+print(f&quot;{ratio * 0.001 / light_year:,.0f}&quot;)</textarea></div>
+<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
+<div class="o"><span class="lab">Output</span><pre id="out" aria-label="What the program printed" aria-live="polite"></pre></div></div><p class="note">To lift Earth 1 millimeter, you would push for this many light-years!</p>
+<p class="note">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p></section>
+<div class="cards"><section class="card"><h2>Try this</h2><p>Change 0.001 to 1, to lift Earth one meter.</p></section>
+<section class="card h"><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Lever">Levers</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Archimedes">Archimedes</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
+</div>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
 </main><script src="../app.js"></script></body></html>

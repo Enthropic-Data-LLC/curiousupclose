@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Symbols That Mean Two Things | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
-<body><header><h1>Symbols That Mean Two Things</h1><p>From the poster “Symbols That Mean Two Things”</p></header><main>
-<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
-<pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Three different e’s in one small program.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="15" spellcheck="false" autocapitalize="off" autocomplete="off"># This e is a famous number, about
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Symbols That Mean Two Things | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
+<body><header><h1>Symbols That Mean Two Things</h1><p>Curious Up Close · Physics Notation</p></header><main>
+<section class="py"><h2>Check it in Python</h2>
+<div class="io"><div class="s"><label for="code">Script (you can change it!)</label><textarea id="code" rows="14" spellcheck="false" autocapitalize="off" autocomplete="off"># This e is a famous number, about
 # 2.718.
 from math import e
 
@@ -15,8 +14,12 @@ print(round(e, 3))  # the math number
 # Physics uses the letter e for this
 # one, too. You have to look at
 # what&#x27;s around it.
-print(1.6e-19)      # one electron&#x27;s charge</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
-<section><h2>Try this</h2><p>Add print(2.5e3) at the end. Guess what it prints first.</p></section>
-<section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/List_of_common_physics_notations">Letters used in physics</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Mathematical_notation">Mathematical notation</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
+print(1.6e-19)      # one electron&#x27;s charge</textarea></div>
+<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
+<div class="o"><span class="lab">Output</span><pre id="out" aria-label="What the program printed" aria-live="polite"></pre></div></div><p class="note">Three different e’s in one small program.</p>
+<p class="note">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p></section>
+<div class="cards"><section class="card"><h2>Try this</h2><p>Add print(2.5e3) at the end. Guess what it prints first.</p></section>
+<section class="card h"><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/List_of_common_physics_notations">Letters used in physics</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Mathematical_notation">Mathematical notation</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
+</div>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
 </main><script src="../app.js"></script></body></html>

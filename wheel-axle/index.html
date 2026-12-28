@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Wheel and Axle | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
-<body><header><h1>The Wheel and Axle</h1><p>From the poster “The Wheel and Axle”</p></header><main>
-<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
-<pre id="out" aria-label="What the program printed" aria-live="polite"></pre><p class="note">Measure the radius of a knob and its shaft.</p>
-<label for="code">The program. You can change it!</label><textarea id="code" rows="11" spellcheck="false" autocapitalize="off" autocomplete="off"># Each tool: its name, how wide the
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Wheel and Axle | Curious Up Close</title><link rel="stylesheet" href="../style.css"></head>
+<body><header><h1>The Wheel and Axle</h1><p>Curious Up Close · Simple Machines</p></header><main>
+<section class="py"><h2>Check it in Python</h2>
+<div class="io"><div class="s"><label for="code">Script (you can change it!)</label><textarea id="code" rows="10" spellcheck="false" autocapitalize="off" autocomplete="off"># Each tool: its name, how wide the
 # wheel is, and how wide the axle is.
 tools = [(&quot;knob&quot;, 28, 4), (&quot;faucet&quot;, 20, 5),
          (&quot;winch&quot;, 200, 20)]   # mm
@@ -11,8 +10,12 @@ for name, wheel, axle in tools:
     # How many times the wheel
     # multiplies your turning force,
     # before friction.
-    print(name, wheel / axle)</textarea><p class="note under">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p>
-<section><h2>Try this</h2><p>Measure a knob’s radius and its shaft’s radius. Add them to the list.</p></section>
-<section><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Wheel_and_axle">The wheel and axle</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Wheel">The history of the wheel</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
+    print(name, wheel / axle)</textarea></div>
+<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
+<div class="o"><span class="lab">Output</span><pre id="out" aria-label="What the program printed" aria-live="polite"></pre></div></div><p class="note">Measure the radius of a knob and its shaft.</p>
+<p class="note">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p></section>
+<div class="cards"><section class="card"><h2>Try this</h2><p>Measure a knob’s radius and its shaft’s radius. Add them to the list.</p></section>
+<section class="card h"><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Wheel_and_axle">The wheel and axle</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Wheel">The history of the wheel</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
+</div>
 <footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0. <a href="../privacy">Privacy</a></footer>
 </main><script src="../app.js"></script></body></html>
