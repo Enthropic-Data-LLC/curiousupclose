@@ -3,7 +3,8 @@ const $=i=>document.getElementById(i),code=$("code"),out=$("out"),run=$("run"),s
 let w,ready=false,busy=false,waiting=false,last=word?word.dataset.start:"";
 const say=t=>{msg.textContent=t};
 function start(){
-  ready=false;w=new Worker("../worker.js",{type:"module"});
+  ready=false;// A worker made from a blob keeps this page's security rules; one loaded from a file would not, because GitHub Pages sends no rules with files.
+  const u=URL.createObjectURL(new Blob(["import("+JSON.stringify(new URL("../worker.js",document.baseURI).href)+").catch(e=>postMessage({fail:String(e)}))"],{type:"text/javascript"}));w=new Worker(u,{type:"module"});
   w.onmessage=({data:d})=>{
     if(d.ready){ready=true;if(waiting){waiting=false;go()}else say("Python is ready.")}
     else if(d.out!==undefined){if(out.textContent.length<20000)out.textContent+=d.out}
