@@ -25,6 +25,7 @@ function start(){
     else if(d.done){busy=false;const r=out.getBoundingClientRect();if(r.bottom>innerHeight||r.top<0)out.scrollIntoView({block:"center"});stop.hidden=true;run.disabled=false;say(d.error?"Python found a problem. Read the last line.":"Done.");if(d.error)out.textContent+=(out.textContent&&!out.textContent.endsWith("\n")?"\n":"")+d.error;out.classList.toggle("bad",!!d.error)}
     else if(d.fail){busy=waiting=false;run.disabled=false;stop.hidden=true;say("Python didn’t load. Check the connection and reload the page.")}
   };
+  const me=w;setTimeout(()=>{if(w===me&&!ready&&waiting)say("Python is still loading. If nothing happens in a minute, try a newer browser or another connection.")},25000);
   w.onerror=()=>{busy=waiting=false;run.disabled=false;stop.hidden=true;say("This browser couldn’t start Python. Try a newer one.")};
 }
 function go(){
