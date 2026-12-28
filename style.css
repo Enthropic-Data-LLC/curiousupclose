@@ -22,3 +22,5 @@ footer{font-size:14px;margin-top:20px;text-align:center}
 @media(forced-colors:active){.on #hl{display:none}.on textarea{color:CanvasText;background:Canvas}}
 .std{margin-top:12px}.std summary{font-weight:700;cursor:pointer;color:var(--c)}.std li,.stds li{margin:10px 0}.stds{list-style:none;padding:0}.gr{opacity:.75}
 .std h3{margin:12px 0 0;font-size:17px}.read{max-width:44em}.stds a{display:inline-block;padding:4px 0}
+.wd{display:flex;gap:10px;align-items:stretch;margin-bottom:14px}.wd input{flex:1;min-width:0;margin:0}#go{background:var(--c);color:#fff;flex:none}.more{margin:20px 0 0}.more a{display:inline-block;padding:11px 18px;border:2px solid var(--c);border-radius:10px;color:var(--c);font-weight:700;text-decoration:none}
+.shop{margin:26px 0 0}

@@ -41,6 +41,7 @@ if(word){
     const v=word.value.normalize("NFD").toUpperCase().replace(/[^A-Z]/g,"").slice(0,+word.dataset.max)||word.dataset.start;
     code.value=code.value.replaceAll('"'+last+'"','"'+v+'"');last=v;paint();
   };
+  $("go").onclick=()=>{if(!busy){word.blur();go()}};
   word.onkeydown=e=>{if(e.key==="Enter"&&!busy){word.blur();go()}};
 }
 code.onkeydown=e=>{if(e.key==="Tab"&&!e.shiftKey){e.preventDefault();code.setRangeText("    ",code.selectionStart,code.selectionEnd,"end");paint()}};
