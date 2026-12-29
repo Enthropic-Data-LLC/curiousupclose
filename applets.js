@@ -227,6 +227,31 @@ const n=v.a==0?"circle":v.a<60?"ellipse":v.a==60?"parabola":"hyperbola",u=2.3,X=
 g.path(P([[X(0),Y(0)],[X(-H*k),Y(H)],[X(H*k),Y(H)]])+"Z","T2 LK");g.l(X(a[2]-3*c),Y(a[3]-3*e),X(b[2]+3*c),Y(b[3]+3*e),"L2");
 g.path(P([...q.map(w=>[270+w[1]*u,92+(w[0]-m)*u]),...q.reverse().map(w=>[270-w[1]*u,92+(w[0]-m)*u])])+"Z","S1 LK");g.t(90,190,"the cut");g.t(270,190,"its shape");
 return{o:[["Shape",n]],n:n=="ellipse"&&open?"Still an ellipse. This cone is too short to show all of it.":n=="circle"?"Every point on the edge is the same distance from the middle.":n=="ellipse"?"Planets travel in ellipses.":n=="parabola"?"Only one tilt makes a parabola: the same slope as the side. Satellite dishes use this curve.":"Steeper than the side. A lamp with a shade can throw this curve on a wall."}}};
+// Jenny: 1,920 lb, 352 sq ft of wing. Lift = half air density x speed squared x area x CL; CL rises with tilt, then stalls past 10 degrees (simplified)
+A.coleman={t:"Fly the Jenny",i:"Bessie’s plane weighed 1,920 pounds. Can you make the lift match, so it stays level?",h:200,
+s:[["a","Wing tilt, in degrees",0,20,1,2],["m","Speed, in miles an hour",40,75,5,60]],ex:[["Cruising",{a:4,m:60},""],["Too slow",{a:4,m:40},""],["Too steep",{a:18,m:60},"That’s a stall."]],
+d:(v,g)=>{const cl=v.a<=10?.3+.08*v.a:1.1-.05*(v.a-10),L=.5*.002377*(v.m*22/15)**2*352*cl,k=L/1920,st=v.a>10,lev=abs(k-1)<=.06,y=100-max(-32,min(32,(k-1)*46)),t=v.a*PI/180,R=(x,z)=>[180+x*cos(t)-z*sin(t),y+x*sin(t)+z*cos(t)];
+g.p([[-52,-9],[-40,-12],[34,-12],[84,-5],[84,1],[24,10],[-40,10],[-52,6]].map(p=>R(...p)),"T1 LK");g.p([[70,-4],[74,-23],[86,-22],[88,-3]].map(p=>R(...p)),"T2 LK");
+for(const x of[-30,2])g.l(...R(x,-28),...R(x+6,12),"LK");for(const[x,z]of[[-14,-28],[-8,13]])g.p([[-25,1],[-22,-3],[-12,-5],[4,-5],[26,1],[0,-1]].map(p=>R(x+p[0],z+p[1])),"T2 LK");
+g.l(...R(-57,-22),...R(-57,20),"LK");g.l(...R(-18,12),...R(-24,30),"LK");g.c(...R(-24,33),7,"NO LK");g.c(...R(18,-18),6,"S1 LK1");
+const u=26*min(k,2.2);g.l(300,100,300,100-u,"L1");g.p([[294,100-u],[306,100-u],[300,90-u]],"S1");g.l(300,108,300,134,"L2");g.p([[294,134],[306,134],[300,144]],"S2");g.t(300,24,"lift","tm");g.t(300,164,"weight","tm");
+return{o:[["Lift",F(round(L/10)*10)+" lb"]],n:st?"Stall! The air can’t follow the top of the wing. Lift drops, drag shoots up, and the plane slows down.":lev?"Level flight! The lift matches the weight.":k>1?"More lift than weight: up you go.":"Not enough lift: you’re sinking. Go faster, or tilt a little more."}}};
+A.merian={t:"Grow a butterfly",i:"Slide through the days. This is a monarch in warm summer weather.",h:180,
+s:[["d","Day",0,32,1,0]],ex:[["Egg",{d:0},""],["Caterpillar",{d:15},""],["Chrysalis",{d:24},""],["Butterfly",{d:31},""]],
+d:(v,g)=>{const d=v.d,X=180,k=d<4?0:d<19?1:d<30?2:3;
+if(k<2){g.path("M50,120Q170,40 310,120Q170,176 50,120Z","T2 LK");g.l(50,120,280,120,"LG")}
+if(k==0)g.c(X,112,6,"WH LK");
+if(k==1){const s=.3+.7*(d-4)/14;for(let i=7;i>0;i--){for(const o of[-3,3])g.l(X-62*s+i*17*s+o*s,112,X-62*s+i*17*s+o*s,112+15*s,"LK1");g.c(X-62*s+i*17*s,106,12*s,(i%2?"YE":"WH")+" LK")}g.c(X-62*s,102,14*s,"SK")}
+if(k==2){g.l(90,24,270,24,"LK");g.path("M180,26C212,34 214,84 200,108Q190,132 180,138Q170,132 160,108C146,84 148,34 180,26Z","S1 LK");g.path("M150,62Q180,74 210,62","NO LG")}
+if(k==3){for(const m of[-1,1]){const x=u=>180+m*u;g.path(`M${x(3)},80C${x(30)},10 ${x(108)},8 ${x(102)},48C${x(98)},84 ${x(44)},96 ${x(3)},92Z`,"S1 LK");g.path(`M${x(3)},92C${x(48)},92 ${x(84)},112 ${x(66)},144C${x(46)},164 ${x(14)},130 ${x(3)},102Z`,"T1 LK");g.l(x(3),70,x(16),38,"LK")}g.p([[176,68],[184,68],[185,120],[180,132],[175,120]],"SK")}
+return{o:[["Stage",["egg","caterpillar","chrysalis","butterfly"][k]]],n:["It takes a few days to hatch.","It eats, grows and sheds its skin again and again.","It isn’t resting! The butterfly is forming inside.","Out it comes. Soon there may be new eggs, and it starts over."][k]}}};
+A.wang={t:"Make an eclipse",i:"The dashed circle is Earth’s shadow, to scale. Slide the full Moon across it.",h:200,
+s:[["x","Slide the Moon",-60,60,2,-60],["h","How high it passes",-4,4,.5,0]],ex:[["Right through",{x:0,h:0},""],["A nibble",{x:0,h:3},""],["A miss",{x:0,h:4},"Most months are like this."]],
+d:(v,g)=>{const r=18,R=r*2.65,X=180+v.x*1.8,Y=100-v.h*r,D=hypot(X-180,Y-100),on=(cx,cy,a,ox,oy,b)=>range(0,179).map(i=>[cx+a*cos(i*PI/90),cy+a*sin(i*PI/90)]).filter(p=>hypot(p[0]-ox,p[1]-oy)<=b+1e-6);
+g.r(0,0,360,200,"SK",6);for(const[x,y]of[[24,30],[70,160],[52,84],[110,20],[250,22],[300,60],[338,150],[276,176]])g.c(x,y,1.5,"WH");g.c(X,Y,r,"YE");let f=0;
+if(D<=R-r)f=1;else if(D<R+r){const a=Math.acos((D*D+r*r-R*R)/(2*D*r)),b=Math.acos((D*D+R*R-r*r)/(2*D*R));f=(r*r*(a-sin(2*a)/2)+R*R*(b-sin(2*b)/2))/(PI*r*r)}
+if(f==1)g.c(X,Y,r,"CU");else if(f>.001){const P=[...on(X,Y,r,180,100,R),...on(180,100,R,X,Y,r)],mx=P.reduce((s,p)=>s+p[0],0)/P.length,my=P.reduce((s,p)=>s+p[1],0)/P.length;if(P.length>2)g.p(P.sort((p,q)=>Math.atan2(p[1]-my,p[0]-mx)-Math.atan2(q[1]-my,q[0]-mx)),"CU")}
+g.c(180,100,R,"NO DS");return{o:[["Moon in shadow",(f>0&&f<.01?"under 1":F(f*100))+"%"]],n:f==1?"A total eclipse! The Moon often turns a dim, coppery red.":f>0?"Part of the Moon is in Earth’s shadow.":abs(v.h)>3.6?"At this height it misses the shadow. The Moon’s path is tilted, so most full Moons miss.":"Full Moon, no eclipse yet. Keep sliding."}}};
 const ST=[[22,28,1.5],[30,38,1],[24,66,2],[44,14,1],[52,30,1.6],[70,20,1.1],[80,42,1.9],[38,82,1.2],[60,78,1],[76,70,1.5],[16,48,0.9],[56,56,1.1],[66,90,1.2],[34,54,0.8],[84,58,0.8],[48,68,0.9]],NB=[68,36],CO=[[32,26],[40,42]];
 A.herschel={t:"Catch the comet",i:"Two smudges. One is a nebula, far beyond our planets. One is a comet. Slide from night to night. Which is which?",h:236,
 s:[["n","Night",1,4,1,1]],
