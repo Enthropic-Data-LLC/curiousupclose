@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; style-src 'self'; connect-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Where does 6 7 show up? | Curious Up Close</title><link rel="stylesheet" href="/style.css?v=08cf3957"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head>
+<body><a class="skip" href="#main">Skip to the page</a><header class="bar"><div><a class="brand" href="/"><img src="/logo.svg" alt="" width="40" height="40">Curious Up Close</a><nav aria-label="Site"><a href="/">Posters</a><a href="/standards">For teachers</a></nav></div></header><main id="main"><div class="top"><div><h1>Where does 6 7 show up?</h1><p>Curious Up Close · Funny Math</p></div></div>
+<section class="grow" id="hunt" hidden><h2>Find your birthday</h2><p>Write it as six digits: month, day, year. March 14, 2015 is <b>031415</b>. Then see where it hides in eight numbers that never end.</p>
+<label for="bd">Your birthday, or any 2 to 8 digits</label><div class="wd"><input id="bd" inputmode="numeric" maxlength="12" placeholder="031415" autocomplete="off" enterkeyhint="search"><button id="hgo" type="button">Search</button></div>
+<p id="hsay" role="status"></p><ul id="hits"></ul>
+<p class="note">Your browser does the looking. What you type isn’t sent or saved. The first search downloads 8 million digits, about 4 MB.</p></section>
+<section class="py"><h2>Check it in Python</h2>
+<div class="io"><div class="s"><label for="code">Script (you can change it!)</label><div class="ed"><div id="hl" aria-hidden="true"><code></code></div><textarea id="code" rows="19" spellcheck="false" autocapitalize="off" autocomplete="off"># isqrt gives the whole-number part
+# of a square root, and it can handle
+# giant numbers.
+from math import isqrt
+
+# Three square roots to search.
+for n in (2, 3, 5):
+    # Multiply by a 1 with 400 zeros
+    # first. That slides 200 decimal
+    # places of the root up into a
+    # whole number.
+    root = str(isqrt(n * 10**400))
+
+    # find counts from 0, so the
+    # digit in front of the decimal
+    # point is number 0 and the first
+    # decimal place is number 1.
+    print(n, root.find(&quot;67&quot;))</textarea></div></div>
+<div class="row"><button id="run">Run</button><button id="stop" hidden>Stop</button><button id="reset">Start over</button><span id="msg" role="status">Loading Python…</span></div>
+<div class="o"><span class="lab">Output</span><pre id="out" aria-label="What the program printed" aria-live="polite"></pre></div></div><p class="note">These are the square roots of 2, 3 and 5, to 200 decimal places.</p>
+<p class="note">The notes after each # are for people. Python skips them. Your poster has the same program with fewer notes.</p></section>
+<div class="cards"><section class="card"><h2>Try this</h2><p>Add 6, 7 and 67 to the list. Which square root gets there first?</p></section>
+<section class="card h"><h2>Read more</h2><ul><li><a href="https://en.wikipedia.org/wiki/Irrational_number">Irrational numbers</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Normal_number">Numbers whose digits look random</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/Golden_ratio">The golden ratio</a> (Wikipedia)</li><li><a href="https://en.wikipedia.org/wiki/E_(mathematical_constant)">The number e</a> (Wikipedia)</li></ul><p>These open other websites.</p></section>
+</div>
+<details class="card std"><summary>For teachers: math standards</summary><p>From the Common Core State Standards for Mathematics:</p><h3>Main match</h3><ul><li><b>8.NS.A.1</b> <span class="gr">Grade 8</span><br>Know that numbers that are not rational are called irrational. Understand informally that every number has a decimal expansion; for rational numbers show that the decimal expansion repeats eventually, and convert a decimal expansion which repeats eventually into a rational number.</li></ul><p class="note">We matched these ourselves. No standards group has reviewed or endorsed our posters. “Main match” means the poster teaches the core idea. No poster replaces a lesson. Wording is shortened where a standard has parts or examples. <a href="../standards">All our math posters by grade</a>.</p><p class="note">Common Core State Standards: © Copyright 2010. National Governors Association Center for Best Practices and Council of Chief State School Officers. All rights reserved.</p></details>
+<p class="more"><a href="/">More posters to try</a></p><footer>The program runs inside your own browser. What you type isn’t sent or saved. Python in the browser is <a href="https://pyodide.org">Pyodide</a>, free software under the Mozilla Public License 2.0.</footer>
+</main><footer class="foot"><p>No cookies, no ads, no accounts.</p><nav aria-label="About this site"><a href="/">Posters</a><a href="/standards">For teachers</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav><p>© 2026 Enthropic Data LLC</p></footer><script src="../hunt.js?v=08cf3957"></script><script src="../app.js?v=08cf3957"></script></body></html>
