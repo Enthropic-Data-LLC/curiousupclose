@@ -48,3 +48,12 @@ footer{font-size:14px;margin-top:20px;text-align:center}
 .SE{fill-opacity:.82}.dr{cursor:grab;touch-action:pan-y}.dr:active{cursor:grabbing}
 .ex{margin:10px 0 0;gap:8px}.ex button{padding:0 14px}.ex button[aria-pressed=true]{background:var(--c);color:#fff}
 .play .tw{fill:#fff}
+/* famous people: the standard page */
+.meet{display:grid;gap:14px;align-items:center;justify-items:center;margin-bottom:12px}.who{width:min(62vw,250px);height:auto}.who .k{stroke:#15181d;stroke-width:1.6}.who .no{fill:none}.who .fa{fill:var(--tb)}.who .pw{fill:#fff}.who .tn{fill-rule:evenodd}.who .t0{fill:color-mix(in srgb,var(--c) 17%,#fff)}.who .t1{fill:color-mix(in srgb,var(--c) 45%,#fff)}.who .t2{fill:var(--c)}.who .t3{fill:#15181d}.who .red{fill:#e2725b}
+.meet dl{width:100%;display:grid;gap:8px}.meet dl div{background:var(--tc);border-radius:10px;padding:9px 14px}.meet dt{font-weight:700;font-size:15px;color:var(--c)}.meet dd{margin:0;font-size:18px}
+.lifeline,.know{margin-top:18px}.lifeline ol{list-style:none;padding:0 0 0 7px;margin-top:10px}.lifeline li{position:relative;margin:0;padding:0 0 16px 24px;border-left:4px solid var(--tc);display:grid;grid-template-columns:3.6em 1fr;gap:8px}.lifeline li:last-child{border-color:transparent;padding-bottom:0}.lifeline li:before{content:"";position:absolute;left:-10px;top:5px;width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--c)}.lifeline b{color:var(--c)}
+.know ul{list-style:none;padding:0;display:grid;gap:10px}.know li{border:2px solid var(--c);border-radius:12px;padding:12px 14px;margin:0}.know .tag{display:inline-block;border-radius:20px;padding:2px 12px;margin-bottom:6px;font-size:15px;background:var(--c);color:#fff}.know .kn1 .tag{background:var(--b)}.know .kn2 .tag{background:#fff;color:#15181d;box-shadow:inset 0 0 0 2px #15181d}.know .kn1{border-color:var(--b)}.know .kn2{border-color:#15181d}
+.card summary{font-weight:700;cursor:pointer;padding:11px 0;min-height:44px}.card details+details{border-top:2px solid var(--tc)}.card details p{padding:0 0 12px}
+@media(min-width:760px){.meet{grid-template-columns:auto 1fr;gap:28px}.know ul{grid-template-columns:repeat(3,1fr)}}
+.play .SM1{fill:#fff;fill-opacity:.35}.play .SM2{fill:#fff;fill-opacity:.6}
+.know~.cards li a{display:inline-block;padding:4px 0}

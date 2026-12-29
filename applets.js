@@ -204,6 +204,21 @@ A.sohcahtoa={i:"Steepen the volcano. What happens to sin, cos and tan?",s:[["d",
 A.endurance={i:"The small boat had to find one island about 800 miles away. How much does a small mistake matter?",s:[["e","Steering mistake, in degrees",0,15,.5,1]],d({e},g){
  const X=m=>30+m*.35,m=800*tan(rad(e));g.l(X(0),50,X(800),50,"LK1 DA");g.l(X(0),50,X(800),50+m*.35,"L1");g.c(X(0),50,5,"SK");g.c(X(800),50,6,"T2 LK");g.t(26,36,"Elephant Island","ts");g.t(340,36,"South Georgia","te");if(m>25)g.t(X(800)+5,52+m*.175,F(m)+" mi","ts sm");
  return{o:[["They'd miss by about",F(m)+" miles"]],n:"Every single degree adds about 14 miles over a trip that long. Frank Worsley had to work out where they were from a few quick looks at the Sun. (A flat drawing of a straight course.)"}}};
+// Famous people. The flower, the bones and the sky are the ones on the posters.
+{const FL=["...####....","..##.#.##..",".#..###..#.",".#.##.##.#.",".#..###..#.","..##.#.##..","....###....",".....#.....",".##..#..##.","..#######..",".....#....."];FL[0]="....###....";
+A.lovelace={t:"Feed the loom",i:"Each card is one row of holes. Each hole is a dark thread. How many cards until you can tell what it is?",h:190,
+s:[["n","Cards read",0,11,1,3]],ex:[["3 cards",{n:3},""],["7 cards",{n:7},""],["All 11",{n:11},"It’s a flower!"]],
+d:(v,g)=>{const u=14;FL.forEach((r,j)=>{const on=j<v.n;[...r].forEach((c,k)=>{if(on)g.r(190+u*k,14+u*j,u,u,(c=="#"?"S1":"T2")+" LG");if(c=="#")g.c(17+u*k,21+u*j,3.4,"SK")});g.r(8,14+u*j+1,u*11+4,u-2,(on?"LG":"LK1")+" NO",2)});g.r(190,14,154,154,"NO LK");g.t(87,184,"cards");g.t(267,184,"cloth");
+const r=v.n?FL[v.n-1]:"";return{o:[["Last card, as a number",v.n?F(parseInt([...r].map(c=>c=="#"?1:0).join(""),2)):"none yet"]],n:v.n?"The computer sees that card as "+[...r].map(c=>c=="#"?1:0).join("")+": 1 for a hole, 0 for no hole.":"No cards yet, so the cloth is blank."}}};
+A.anning={t:"Count the neck bones",i:"Slide to add bones to the neck. When would you say “that can’t be real”?",h:150,
+s:[["n","Neck bones",1,40,1,7]],ex:[["You",{n:7},"You have 7."],["Giraffe",{n:7},"A giraffe has 7 too. Each one is just very long."],["Mary’s monster",{n:35},"Her plesiosaur had about 35."]],
+d:(v,g)=>{const x0=46,w=7.4;g.c(26,75,17,"T2 LK");g.c(20,70,3,"SK");for(let k=0;k<v.n;k++)g.r(x0+w*k,75-9+7*sin(k/6),w-1.6,18,"T1 LK1",2);g.t(x0+w*v.n/2,128,pl(v.n,"bone"),"tm");
+return{o:[["Compared with you",F(v.n/7,1)+" times as many"]],n:v.n==7?"Nearly every mammal has 7, from mice to whales.":v.n>30?"No wonder a famous expert thought it was a fake!":"Bones are all drawn the same size here. Real ones aren’t."}}};
+const ST=[[22,28,1.5],[30,38,1],[24,66,2],[44,14,1],[52,30,1.6],[70,20,1.1],[80,42,1.9],[38,82,1.2],[60,78,1],[76,70,1.5],[16,48,0.9],[56,56,1.1],[66,90,1.2],[34,54,0.8],[84,58,0.8],[48,68,0.9]],NB=[68,36],CO=[[32,26],[40,42]];
+A.herschel={t:"Catch the comet",i:"Two smudges. One is a nebula, far beyond our planets. One is a comet. Slide from night to night. Which is which?",h:236,
+s:[["n","Night",1,4,1,1]],
+d:(v,g)=>{const q=2.2,X=x=>180+(x-50)*q,Y=y=>118+(y-50)*q,k=v.n-1,sm=(x,y)=>{g.c(X(x),Y(y),12,"SM1");g.c(X(x),Y(y),6.6,"SM2")};g.c(180,118,108,"SK");for(const[x,y,r]of ST)g.c(X(x),Y(y),r*2,"WH");sm(...NB);sm(CO[0][0]+(CO[1][0]-CO[0][0])*k,CO[0][1]+(CO[1][1]-CO[0][1])*k);
+return{o:[["Night",v.n+" of 4"]],n:v.n==1?"You can’t tell from one night. Slide to the next.":"One smudge moved among the stars: that’s the comet! The other stayed put. This sky is made up, but it’s the trick Caroline used in 1786."}}};}
 // Draws the applet, wires up sliders and buttons.
 document.querySelectorAll(".play").forEach((box,bi)=>{const a=A[box.dataset.a];if(!a)return;const pre=bi?`s${bi}-`:"s-";
 const N="http://www.w3.org/2000/svg",H=a.h||200,mk=(t,p,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=(x+"").replace(/'/g,"’");p.append(e);return e};
