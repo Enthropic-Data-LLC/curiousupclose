@@ -214,6 +214,11 @@ A.anning={t:"Count the neck bones",i:"Slide to add bones to the neck. When would
 s:[["n","Neck bones",1,40,1,7]],ex:[["You",{n:7},"You have 7."],["Giraffe",{n:7},"A giraffe has 7 too. Each one is just very long."],["Mary’s monster",{n:35},"Her plesiosaur had about 35."]],
 d:(v,g)=>{const x0=46,w=7.4;g.c(26,75,17,"T2 LK");g.c(20,70,3,"SK");for(let k=0;k<v.n;k++)g.r(x0+w*k,75-9+7*sin(k/6),w-1.6,18,"T1 LK1",2);g.t(x0+w*v.n/2,128,pl(v.n,"bone"),"tm");
 return{o:[["Compared with you",F(v.n/7,1)+" times as many"]],n:v.n==7?"Nearly every mammal has 7, from mice to whales.":v.n>30?"No wonder a famous expert thought it was a fake!":"Bones are all drawn the same size here. Real ones aren’t."}}};
+const OR=range(0,99).map(i=>i*37%100);   // the order the dots go out: scattered, always the same
+A.curie={t:"Watch it fade",i:"Each dot is a bit of radium. Slide through time and watch it turn into something else.",h:196,
+s:[["y","Years from now",0,8000,100,0]],ex:[["Now",{y:0},""],["1,600 years",{y:1600},"Half are gone."],["3,200 years",{y:3200},"Half of the half that was left."],["4,800 years",{y:4800},"And half again."]],
+d:(v,g)=>{const p=100*.5**(v.y/1600),n=round(p);OR.forEach((o,i)=>g.c(94+(i%10)*19,12+floor(i/10)*19,7,o<n?"S1":"T2 LG"));
+return{o:[["Radium left",(p<10?F(p,1):F(p))+"%"]],n:v.y?"It never runs out on a set day. Every 1,600 years, half of what’s left changes.":"Radium today. Some of it is still in Marie’s notebooks."}}};
 const ST=[[22,28,1.5],[30,38,1],[24,66,2],[44,14,1],[52,30,1.6],[70,20,1.1],[80,42,1.9],[38,82,1.2],[60,78,1],[76,70,1.5],[16,48,0.9],[56,56,1.1],[66,90,1.2],[34,54,0.8],[84,58,0.8],[48,68,0.9]],NB=[68,36],CO=[[32,26],[40,42]];
 A.herschel={t:"Catch the comet",i:"Two smudges. One is a nebula, far beyond our planets. One is a comet. Slide from night to night. Which is which?",h:236,
 s:[["n","Night",1,4,1,1]],
