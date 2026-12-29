@@ -219,6 +219,14 @@ A.curie={t:"Watch it fade",i:"Each dot is a bit of radium. Slide through time an
 s:[["y","Years from now",0,8000,100,0]],ex:[["Now",{y:0},""],["1,600 years",{y:1600},"Half are gone."],["3,200 years",{y:3200},"Half of the half that was left."],["4,800 years",{y:4800},"And half again."]],
 d:(v,g)=>{const p=100*.5**(v.y/1600),n=round(p);OR.forEach((o,i)=>g.c(94+(i%10)*19,12+floor(i/10)*19,7,o<n?"S1":"T2 LG"));
 return{o:[["Radium left",(p<10?F(p,1):F(p))+"%"]],n:v.y?"It never runs out on a set day. Every 1,600 years, half of what’s left changes.":"Radium today. Some of it is still in Marie’s notebooks."}}};
+A.hypatia={t:"Slice the cone",i:"Tilt the cut and watch its shape change. The cone’s side slopes at 60°.",h:200,
+s:[["a","Tilt of the cut",0,90,5,30]],ex:[["Circle",{a:0},"A flat cut."],["Ellipse",{a:35},"Tilt it and the circle stretches."],["Parabola",{a:60},"The cut slopes just like the cone’s side."],["Hyperbola",{a:90},"Straight down."]],
+d:(v,g)=>{const H=62,k=1/sqrt(3),t=v.a*PI/180,c=cos(t),e=sin(t),q=[];let open=0;
+for(let s=-60;s<=90;s+=.25){const x=8+s*c,z=26+s*e,r=(k*z)**2-x*x;if(z<0||r<0){if(q.length)break;continue}if(z>H){open=1;break}q.push([s,sqrt(r),x,z])}
+const n=v.a==0?"circle":v.a<60?"ellipse":v.a==60?"parabola":"hyperbola",u=2.3,X=x=>90+x*u,Y=z=>12+z*u,a=q[0],b=q[q.length-1],m=(a[0]+b[0])/2,P=p=>p.map((w,i)=>(i?"L":"M")+w[0].toFixed(1)+","+w[1].toFixed(1)).join("");
+g.path(P([[X(0),Y(0)],[X(-H*k),Y(H)],[X(H*k),Y(H)]])+"Z","T2 LK");g.l(X(a[2]-3*c),Y(a[3]-3*e),X(b[2]+3*c),Y(b[3]+3*e),"L2");
+g.path(P([...q.map(w=>[270+w[1]*u,92+(w[0]-m)*u]),...q.reverse().map(w=>[270-w[1]*u,92+(w[0]-m)*u])])+"Z","S1 LK");g.t(90,190,"the cut");g.t(270,190,"its shape");
+return{o:[["Shape",n]],n:n=="ellipse"&&open?"Still an ellipse. This cone is too short to show all of it.":n=="circle"?"Every point on the edge is the same distance from the middle.":n=="ellipse"?"Planets travel in ellipses.":n=="parabola"?"Only one tilt makes a parabola: the same slope as the side. Satellite dishes use this curve.":"Steeper than the side. A lamp with a shade can throw this curve on a wall."}}};
 const ST=[[22,28,1.5],[30,38,1],[24,66,2],[44,14,1],[52,30,1.6],[70,20,1.1],[80,42,1.9],[38,82,1.2],[60,78,1],[76,70,1.5],[16,48,0.9],[56,56,1.1],[66,90,1.2],[34,54,0.8],[84,58,0.8],[48,68,0.9]],NB=[68,36],CO=[[32,26],[40,42]];
 A.herschel={t:"Catch the comet",i:"Two smudges. One is a nebula, far beyond our planets. One is a comet. Slide from night to night. Which is which?",h:236,
 s:[["n","Night",1,4,1,1]],
