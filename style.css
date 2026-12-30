@@ -69,3 +69,4 @@ footer{font-size:14px;margin-top:20px;text-align:center}
 @keyframes jig2{25%{transform:translate(1.4px,-.6px)}75%{transform:translate(-1.4px,.6px)}}
 @keyframes jig3{20%{transform:translate(3.2px,-1.6px)}45%{transform:translate(-2.8px,2px)}70%{transform:translate(2.6px,1.8px)}90%{transform:translate(-3px,-1.4px)}}
 @media(prefers-reduced-motion:reduce){.JIG1,.JIG2,.JIG3{animation:none}}
+.rg{display:flex;align-items:center;gap:8px}.rg input{flex:1;min-width:0}.play .pm{flex:none;width:48px;height:48px;padding:0;margin:0;font-size:24px;line-height:1;touch-action:manipulation}.play .how{margin:2px 0 0;font-size:15px;color:#4b5563;grid-column:1/-1}.play svg.gr{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.play svg.gr.on{cursor:grabbing}@media print{.pm,.how{display:none}}
